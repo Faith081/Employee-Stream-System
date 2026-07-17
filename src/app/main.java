@@ -18,8 +18,8 @@ public class main {
 
         List<Employee> employees = employeeData.getEmployees();
 
-        List<String> employ = employeeService.displayEmployeeNames(employees);
-        List<String> employees1 = employeeService.displayItEmployees(employees);
+        List<String> displayEmployeeNames = employeeService.displayEmployeeNames(employees);
+        List<String> displayItEmployees = employeeService.displayItEmployees(employees);
         Map<String, List<Employee>> department = employeeService.groupEmployeesByDepartment(employees);
 
         Double employ3 = employeeService.employeeHightesSalary(employees);
@@ -27,7 +27,7 @@ public class main {
 
         Double employ4 = employeeService.sumTotalSalary(employees);
 
-        List<Employee> employ5 = employeeService.sortEmployeeBySalary(employees);
+        List<Employee> sortedEmployeeBySalary = employeeService.sortEmployeeBySalary(employees);
 
         employeeService.displayEmployee(employees);
 
@@ -37,9 +37,9 @@ public class main {
 
 //        we can use lambda method
         employees.forEach(employee -> System.out.println(employee));
-        employ.forEach(System.out::println);
+        displayEmployeeNames.forEach(System.out::println);
 
-        employees1.forEach(System.out::println);
+        displayItEmployees.forEach(System.out::println);
 
         department.forEach((department1, epmloyeesList) ->{
 
@@ -53,7 +53,7 @@ public class main {
         System.out.println(employ4);
 
 
-        employ5.forEach(System.out::println);
+        sortedEmployeeBySalary.forEach(System.out::println);
 
 
 
